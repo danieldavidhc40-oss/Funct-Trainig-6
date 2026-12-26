@@ -1,0 +1,16 @@
+{
+  "name": "Entrenamiento funcional",
+  "short_name": "Entreno",
+  "description": "Planificación y seguimiento de sesiones de entrenamiento funcional por cliente",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1d2430",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
